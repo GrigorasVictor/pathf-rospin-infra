@@ -1,0 +1,24 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    Pathfinders
+Team code:    pathf
+Members:
+  - Grigoras Victor, GrigorasVictor
+  - Timaru Andrei
+  - Mincu Ioana
+  - Macri Tudor, Macrew2624
+  - Trescovan Paul, PaulTres
+
+Apps repository:   https://github.com/GrigorasVictor/pathf-rospin-apps
+Infra repository:  https://github.com/GrigorasVictor/pathf-rospin-infra
+
+Live frontend:     https://rospin-ui-pathf-dev-85fe.icyglacier-e898129d.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-pathf-dev-85fe.icyglacier-e898129d.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/GrigorasVictor/pathf-rospin-infra/actions/runs/47189249054
+  backend:    https://github.com/GrigorasVictor/pathf-rospin-apps/actions/runs/47190928712
+  frontend:   https://github.com/GrigorasVictor/pathf-rospin-apps/actions/runs/47188919496
+
+What did your AI agent change? (one sentence)
+  Guided the full Azure Terraform, OIDC, and GitHub Actions deployment process using the AI workflow, and added the Onesti (Trotus Valley) study region with Sentinel-2 NDVI sample data.
